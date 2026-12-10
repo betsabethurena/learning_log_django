@@ -1,15 +1,22 @@
-# Virtual environment
+# Virtual environments
 ll_env/
+venv/
+env/
 
-# Python cache files
+# Database
+db.sqlite3
+
+# Python cache
 __pycache__/
 *.py[cod]
 
-# Django database
-db.sqlite3
-
-# Environment variables
+# Environment variables and secrets
 .env
+.env.*
 
-# IDE settings
+# Django generated files
+staticfiles/
+
+# IDE files
 .vscode/
+.idea/
